@@ -26,7 +26,7 @@ import com.bocchi.player.data.settings.AppFont
 
 // Apple Music's signature red. No longer the primary accent, but kept for the
 // spots (Replay's rank badge) that want that specific red regardless of theme.
-val AccentRed = Color(0xFF5B5BD6)
+val AccentRed = Color(0xFFF2559B)
 
 /*
  * Bocchi's own palette. Charcoal, not black: black is Bocchi's, and a lifted
@@ -34,19 +34,19 @@ val AccentRed = Color(0xFF5B5BD6)
  * is the accent, a warm amber the one secondary, and every grey between them
  * leans blue so the two belong to the same room.
  */
-val BocchiCharcoal = Color(0xFF0E1015)
-val BocchiCharcoalRaised = Color(0xFF161922)
-val BocchiCharcoalCard = Color(0xFF1E222C)
-val BocchiIndigo = Color(0xFF7B6CFF)
-val BocchiIndigoDeep = Color(0xFF4B3FD0)
-val BocchiAmber = Color(0xFFE8A33D)
-val BocchiMuted = Color(0xFF9AA1B2)
+val BocchiCharcoal = Color(0xFF0D0912)
+val BocchiCharcoalRaised = Color(0xFF171021)
+val BocchiCharcoalCard = Color(0xFF221933)
+val BocchiIndigo = Color(0xFFB57BFF)
+val BocchiIndigoDeep = Color(0xFF7C3AED)
+val BocchiAmber = Color(0xFFFF6FB1)
+val BocchiMuted = Color(0xFFA79CBD)
 
 private val DarkColors = darkColorScheme(
     primary = BocchiIndigo,
-    onPrimary = Color(0xFF0B0A1F),
-    primaryContainer = Color(0xFF241F52),
-    onPrimaryContainer = Color(0xFFD9D3FF),
+    onPrimary = Color(0xFF14082B),
+    primaryContainer = Color(0xFF3A1F66),
+    onPrimaryContainer = Color(0xFFEBDDFF),
     secondary = BocchiAmber,
     onSecondary = Color(0xFF221503),
     background = BocchiCharcoal,
@@ -55,8 +55,8 @@ private val DarkColors = darkColorScheme(
     onSurface = Color(0xFFF2F3F7),
     surfaceVariant = BocchiCharcoalCard,
     onSurfaceVariant = BocchiMuted,
-    outline = Color(0xFF313746),
-    outlineVariant = Color(0xFF232833),
+    outline = Color(0xFF3A2D52),
+    outlineVariant = Color(0xFF2A2040),
 )
 
 private val LightColors = lightColorScheme(
@@ -186,11 +186,11 @@ private val CairoFamily = FontFamily(
  * everywhere.
  */
 val BocchiShapes = Shapes(
-    extraSmall = RoundedCornerShape(8.dp),
-    small = RoundedCornerShape(12.dp),
-    medium = RoundedCornerShape(16.dp),
-    large = RoundedCornerShape(20.dp),
-    extraLarge = RoundedCornerShape(28.dp),
+    extraSmall = RoundedCornerShape(10.dp),
+    small = RoundedCornerShape(16.dp),
+    medium = RoundedCornerShape(22.dp),
+    large = RoundedCornerShape(28.dp),
+    extraLarge = RoundedCornerShape(36.dp),
 )
 
 @OptIn(androidx.compose.ui.text.ExperimentalTextApi::class)
